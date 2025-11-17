@@ -1,0 +1,9 @@
+<form action="/submit/" method="POST">
+  <label>Name:</label>
+  <input type="text" name="username">
+
+  <label>Email:</label>
+  <input type="email" name="email">
+
+  <button type="submit">Submit</button>
+</form>
